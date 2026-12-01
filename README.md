@@ -1,12 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="hexdump of a memory region that reads: security engineer who tests apps and reads memory. Mobile app security, VAPT, memory forensics, DevSecOps. Ahmedabad, India">
-</picture>
-
-A security engineer who tests apps and reads memory. I work on mobile app security, VAPT, Windows memory forensics and DevSecOps, from Ahmedabad, India.
-
-**[omnagdaa.github.io](https://omnagdaa.github.io/)** · [LinkedIn](https://www.linkedin.com/in/omnagdaa/) · Open to security engineering, VAPT and mobile security roles
-
 ## What I work on
 
 | Area | What it covers | Tools |
@@ -46,5 +37,3 @@ A security engineer who tests apps and reads memory. I work on mobile app securi
 
 - [TryHackMe Roadmap](https://github.com/omnagdaa/TryHackMe-Roadmap): 500+ free TryHackMe rooms, organised by topic
 - [NFSU Goa CS Materials](https://github.com/omnagdaa/NFSU-Goa-CS-Materials): books and notes for Cyber Security at NFSU Goa
-
-Projects, guides, notes and writeups are on [omnagdaa.github.io](https://omnagdaa.github.io/).
