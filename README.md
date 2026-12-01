@@ -1,67 +1,50 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="hexdump of a memory region that reads: security engineer who tests apps and reads memory. Mobile app security, VAPT, memory forensics, DevSecOps. Ahmedabad, India">
+</picture>
+
+A security engineer who tests apps and reads memory. I work on mobile app security, VAPT, Windows memory forensics and DevSecOps, from Ahmedabad, India.
+
+**[omnagdaa.github.io](https://omnagdaa.github.io/)** · [LinkedIn](https://www.linkedin.com/in/omnagdaa/) · Open to security engineering, VAPT and mobile security roles
+
+## What I work on
+
+| Area | What it covers | Tools |
+| --- | --- | --- |
+| Mobile app security | Testing Android and iOS apps against OWASP MASVS and MASTG: storage, cryptography, network traffic, platform interaction, tampering | OWASP MASVS, MASTG, Android, iOS |
+| VAPT | Assessing web applications, APIs and networks, ending in findings someone can reproduce and fix | OWASP Top 10, API security, network testing |
+| Memory forensics | Windows memory analysis: hidden processes, injected code, network artefacts, credentials and timelines | Volatility 3, YARA, DumpScope |
+| DevSecOps | Security in the delivery pipeline: CI checks, container builds, release automation | Docker, Kubernetes, GitHub Actions, Linux |
+
+## Tools I use
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/powershell/powershell-original.svg" width="36" height="36" alt="PowerShell" title="PowerShell">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" title="C++">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" width="36" height="36" alt="Android" title="Android">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/archlinux/archlinux-original.svg" width="36" height="36" alt="Arch Linux" title="Arch Linux">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" width="36" height="36" alt="Kubernetes" title="Kubernetes">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" width="36" height="36" alt="SQLite" title="SQLite">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/qt/qt-original.svg" width="36" height="36" alt="Qt" title="Qt">&nbsp;
 </p>
 
-<p align="center">
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXcyNW1wYnI4b2N5eDQ4MGNyZzEzbzVqcWFzcTFnejNpbGVrcXZkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/ZBPy22X28Rqg8uCzXg/giphy.gif" width="200" hegiht="200" />
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXQxZ3VzMWo4eW1lMzdwZDIxdHloOW5kc3pnOGxhNDZxMXZybGFqMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/WS2fde3f9QNphMw3GL/giphy.gif" width="200" height="200"/>
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2M5cTI2dTh2bzd6cG13dm9mZGxhZnp3ejdsYXZ6bXI5Mnh1cWV0cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fS54t1un4OddHeCs69/giphy.gif" width="200" height="200"/>
-</p>
+## Background
 
----
+- Master's in Cyber Security
+- DFIR intern
+- Bachelor's in Cyber Security
 
-<h2> 👨🏻‍💻 &nbsp;A Little Bit About Me and My Interests</h2>
+## Also here
 
-```yaml
-name: Om Nagda
-located_in: Ahemdabad, Gujarat
-current_job: Cybergeek
-education:
-  [
-    "Master's in Cyber Security"
-    "Bachelor's in Cyber Security"
-]
-company: available for work
+- [TryHackMe Roadmap](https://github.com/omnagdaa/TryHackMe-Roadmap): 500+ free TryHackMe rooms, organised by topic
+- [NFSU Goa CS Materials](https://github.com/omnagdaa/NFSU-Goa-CS-Materials): books and notes for Cyber Security at NFSU Goa
 
-fields_of_interests:
-[
-  "Pentesting/Redteaming"
-  "Worked in DFIR"
-  "Devops"
-]
-
-technical_background:
-[
-  "Intern - DFIR Intern"
-]
-
-currently_learning: ["Devops, Redteaming, Pentesting"]
-2026 Goals: [
-  "create at least 4 projects worth while"
-  "complete red-teaming and pentesting modules on tryhackme"
-]
-hobbies: ["exploring places"]
-```
-
----  
-  
-<h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" height="45"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="45" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" width=45 height=45/>                 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width=45 height=45/>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+Projects, guides, notes and writeups are on [omnagdaa.github.io](https://omnagdaa.github.io/).
